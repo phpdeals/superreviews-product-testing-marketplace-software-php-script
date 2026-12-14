@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/superreviews-product-testing-marketplace-software-php-script/sitemap.xml
